@@ -434,6 +434,7 @@ ________________________________________________________________________________
 `Acrobat Reader > Preferences > Signatures > Document Timestamping > More > Time Stamp Servers > New > Add Name and URL from the List Below` -
 _________________________________________________________________________________________
 ```
+Identrust HID Global - http://timestamp.identrust.com
 entrust - http://timestamp.entrust.net/TSS/RFC3161sha2TS
 DigiCert - http://timestamp.digicert.com
 GeoTrust - https://timestamp.geotrust.com
